@@ -27,20 +27,37 @@ The following topics cover the core building blocks of Python programming.
 
 ---
 
-## 📦 Libraries (In Progress)
+## 📦 Libraries
 
-This section will include practice and exploration of important Python libraries used in **data science and development**.
+The following libraries have been covered through notebooks and practice projects.
 
-Planned libraries include:
+### Completed
 
-- NumPy
-- Pandas
+- **NumPy**
+  - Jupyter Notebook basics
+  - Arrays, attributes, and methods
+  - Reshaping and resizing arrays
+  - Indexing and slicing
+  - Array operations
+  - Practice exercises
+- **Pandas**
+  - Series and DataFrames
+  - Missing data handling
+  - Merging, joining, and concatenation
+  - GroupBy and aggregation
+  - Pivot tables
+  - Data operations
+  - Data Capstone Project
+  - Feature Extraction Project
+
+### Planned
+
 - Matplotlib
 - Seaborn
 - Plotly
 - Statistics for Data Science
 
-More libraries and examples will be added as the learning progresses.
+More libraries and examples will be added as learning progresses.
 
 ---
 
@@ -61,4 +78,4 @@ More libraries and examples will be added as the learning progresses.
 
 ## 📌 Status
 
-Actively updating as I continue learning and practicing Python libraries.
+Python fundamentals, NumPy, and Pandas are completed. Additional libraries and projects are actively being added.
